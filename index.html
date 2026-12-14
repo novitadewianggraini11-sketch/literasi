@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cerdas Digital - Portal Literasi Digital</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigasi -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">Cerdas<span>Digital</span></a>
+            <ul class="nav-links">
+                <li><a href="#beranda">Beranda</a></li>
+                <li><a href="#pilar">4 Pilar</a></li>
+                <li><a href="#tips">Tips Aman</a></li>
+                <li><a href="#kuis">Kuis</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="beranda" class="hero">
+        <div class="container">
+            <h1>Jadilah Pengguna Internet yang Cerdas & Bijak</h1>
+            <p>Pelajari cara melindungi privasi, mengenali informasi hoaks, dan beretika di ruang digital untuk masa depan yang lebih aman.</p>
+            <a href="#pilar" class="btn-primary">Mulai Belajar</a>
+        </div>
+    </header>
+
+    <!-- 4 Pilar Literasi Digital -->
+    <section id="pilar" class="section">
+        <div class="container">
+            <h2 class="section-title">4 Pilar Literasi Digital</h2>
+            <p class="section-subtitle">Kerangka utama untuk beraktivitas secara sehat dan aman di dunia maya.</p>
+            <div class="grid-4">
+                <div class="card">
+                    <div class="icon">🛡️</div>
+                    <h3>Digital Safety</h3>
+                    <p>Kemampuan menjaga keamanan perangkat, melindungi data pribadi, dan menghindari penipuan daring.</p>
+                </div>
+                <div class="card">
+                    <div class="icon">🤝</div>
+                    <h3>Digital Ethics</h3>
+                    <p>Memahami tata krama, saling menghormati, dan menghindari perundungan siber (cyberbullying).</p>
+                </div>
+                <div class="card">
+                    <div class="icon">💡</div>
+                    <h3>Digital Skills</h3>
+                    <p>Kecakapan menggunakan perangkat keras, perangkat lunak, serta mesin pencari secara efektif.</p>
+                </div>
+                <div class="card">
+                    <div class="icon">🌏</div>
+                    <h3>Digital Culture</h3>
+                    <p>Membiasakan nilai-nilai positif, toleransi, dan menjaga budaya bangsa saat berinteraksi online.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tips Keamanan Digital -->
+    <section id="tips" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">Tips Praktis Aman di Internet</h2>
+            <div class="tips-list">
+                <div class="tip-item">
+                    <h4>1. Aktifkan Autentikasi Dua Faktor (2FA)</h4>
+                    <p>Selalu tambahkan lapisan keamanan ekstra pada akun media sosial dan email agar tidak mudah diretas.</p>
+                </div>
+                <div class="tip-item">
+                    <h4>2. Saring Sebelum Sharing</h4>
+                    <p>Periksa sumber berita dan pastikan kebenarannya melalui situs cek fakta sebelum membagikannya ke grup.</p>
+                </div>
+                <div class="tip-item">
+                    <h4>3. Jaga Kerahasiaan Data Pribadi</h4>
+                    <p>Hindari mengunggah foto KTP, tiket perjalanan, alamat rumah, atau nomor telepon secara publik.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kuis Interaktif -->
+    <section id="kuis" class="section">
+        <div class="container">
+            <h2 class="section-title">Uji Pemahamanmu</h2>
+            <div class="quiz-box" id="quiz-container">
+                <div id="question-area">
+                    <p class="quiz-progress" id="progress-text">Pertanyaan 1 dari 3</p>
+                    <h3 id="question-text">Memuat pertanyaan...</h3>
+                    <div class="options" id="options-container"></div>
+                </div>
+                <div id="result-area" class="hidden">
+                    <h3>Hasil Kuis Kamu</h3>
+                    <p id="score-text"></p>
+                    <p id="feedback-text"></p>
+                    <button class="btn-primary" onclick="restartQuiz()">Ulangi Kuis</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 CerdasDigital. Dibuat untuk Edukasi Literasi Digital.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
